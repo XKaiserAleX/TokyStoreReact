@@ -1,0 +1,72 @@
+[
+  {
+    "code": "P001",
+    "name": "Nintendo Switch OLED",
+    "price": 349990,
+    "category": "Consolas",
+    "image": "/assets/img/switch_oled.jpg"
+  },
+  {
+    "code": "P002",
+    "name": "PlayStation 5",
+    "price": 599990,
+    "category": "Consolas",
+    "image": "/assets/img/ps5.jpg"
+  },
+  {
+    "code": "P003",
+    "name": "Xbox Series X",
+    "price": 559990,
+    "category": "Consolas",
+    "image": "/assets/img/xbox_series_x.jpg"
+  },
+  {
+    "code": "P004",
+    "name": "Teclado Mecánico RGB",
+    "price": 39990,
+    "category": "Periféricos",
+    "image": "/assets/img/keyboard.jpeg"
+  },
+  {
+    "code": "P005",
+    "name": "Mouse Gamer Inalámbrico",
+    "price": 25990,
+    "category": "Periféricos",
+    "image": "/assets/img/mouse.jpeg"
+  },
+  {
+    "code": "P006",
+    "name": "Audífonos Bluetooth",
+    "price": 49990,
+    "category": "Audio",
+    "image": "/assets/img/headphones.jpeg"
+  },
+  {
+    "code": "P007",
+    "name": "Control PS5 DualSense",
+    "price": 79990,
+    "category": "Accesorios",
+    "image": "/assets/img/dualsense.jpg"
+  },
+  {
+    "code": "P008",
+    "name": "Control Xbox Elite",
+    "price": 129990,
+    "category": "Accesorios",
+    "image": "/assets/img/xbox_elite.jpeg"
+  },
+  {
+    "code": "P009",
+    "name": "Silla Gamer Ergonómica",
+    "price": 159990,
+    "category": "Accesorios",
+    "image": "/assets/img/gaming_chair.jpeg"
+  }
+]
+
+
+
+
+
+
+

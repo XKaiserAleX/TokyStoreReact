@@ -1,0 +1,310 @@
+:root { 
+  --brand: #e60012;  /* Rojo oficial TokyoStore */
+}
+
+/* ==========================
+   BASE GENERAL
+========================== */
+* { 
+  box-sizing: border-box; 
+}
+
+body { 
+  font-family: Inter, system-ui, Arial, sans-serif; 
+  min-height: 100vh;
+  position: relative;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+.navbar { 
+  border-bottom: 1px solid #eee; 
+}
+
+.brand { 
+  font-weight: 800; 
+  color: var(--brand) !important; 
+  letter-spacing: .5px; 
+}
+
+/* ==========================
+   HERO
+========================== */
+.hero { 
+  background: linear-gradient(135deg, #fff, #ffe9ec); 
+  border-radius: 22px; 
+  padding: 28px; 
+}
+
+/* ==========================
+   CARDS PRODUCTOS
+========================== */
+.product-card { 
+  border: 0; 
+  border-radius: 16px; 
+  overflow: hidden; 
+  box-shadow: 0 8px 24px rgba(0,0,0,.06); 
+}
+
+.product-card .card-img-top { 
+  height: 180px; 
+  object-fit: cover; 
+}
+
+.badge-cat { 
+  background: #f1f3f5; 
+  color: #555; 
+  font-weight: 600; 
+}
+
+/* ==========================
+   FOOTER
+========================== */
+.footer { 
+  border-top: 1px solid #eee; 
+}
+
+.footer-custom {
+  background: #111;       /* Fondo oscuro */
+  color: #f1f1f1;         /* Texto claro */
+}
+
+.footer-custom .footer-link {
+  color: #f1f1f1;
+  text-decoration: none;
+}
+
+.footer-custom .footer-link:hover {
+  color: #ff4d4d; /* Rojo gamer */
+  text-decoration: underline;
+}
+
+.footer-custom h5, 
+.footer-custom h4 {
+  color: #ffffff !important; 
+}
+
+/* ==========================
+   BOTONES UNIFICADOS
+========================== */
+.btn-brand, .btn-tokyo {
+  background-color: #e63946; /* Rojo gamer */
+  color: white !important;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-brand:hover, .btn-tokyo:hover {
+  background-color: #c1121f; 
+  color: white !important;
+}
+
+/* ==========================
+   TABLAS
+========================== */
+.table tfoot td { 
+  border-top: 2px solid #eee; 
+}
+
+/* ==========================
+   MODO OSCURO GAMER
+========================== */
+body.dark-mode {
+  background-color: #0d0d0d;
+  background-image: url("https://www.transparenttextures.com/patterns/hexellence.png");
+  background-repeat: repeat;
+  background-size: 200px 200px;
+  color: #f5f5f5;
+}
+
+/* Bordes gamer oscuros */
+body.dark-mode::before,
+body.dark-mode::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  width: 140px;
+  height: 100%;
+  background: linear-gradient(180deg, #ff004c, #00d4ff, #7d00ff, #ff004c);
+  background-size: 400% 400%;
+  filter: blur(90px);
+  opacity: 0.9;
+  animation: neonFlow 6s linear infinite;
+  z-index: -1;
+}
+
+body.dark-mode::before { left: 0; }
+body.dark-mode::after { right: 0; }
+
+/* ==========================
+   MODO CLARO GAMER
+========================== */
+body.light-mode {
+  background-color: #fafafa;
+  background-image: url("https://www.transparenttextures.com/patterns/diagmonds-light.png");
+  background-repeat: repeat;
+  background-size: 220px 220px;
+  color: #111;
+}
+
+/* Bordes gamer claros */
+body.light-mode::before,
+body.light-mode::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  width: 140px;
+  height: 100%;
+  background: linear-gradient(180deg, #ff3366, #ffcc00, #ff6600, #ff3366);
+  background-size: 300% 300%;
+  filter: blur(100px);
+  opacity: 0.85;
+  animation: neonPulse 5s ease-in-out infinite;
+  z-index: -1;
+}
+
+body.light-mode::before { left: 0; }
+body.light-mode::after { right: 0; }
+
+/* ==========================
+   ANIMACIONES
+========================== */
+@keyframes neonFlow {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 0% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+@keyframes neonPulse {
+  0%, 100% { opacity: 0.6; filter: blur(110px); }
+  50% { opacity: 1; filter: blur(85px); }
+}
+
+/* --- CHATBOT ESTILO GAMER --- */
+.chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+.chatbot-toggle {
+  background: linear-gradient(45deg, #e60012, #00d4ff);
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(230, 0, 18, 0.8);
+}
+
+.chatbot-window {
+  width: 320px;
+  height: 420px;
+  background: #1a1a1a;
+  border: 2px solid #e60012;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(0, 212, 255, 0.6);
+}
+
+.chatbot-header {
+  background: linear-gradient(90deg, #e60012, #00d4ff);
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+}
+
+.chatbot-messages {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  background: url("https://www.transparenttextures.com/patterns/hexellence.png");
+}
+
+.msg {
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin: 6px 0;
+  max-width: 85%;
+  font-size: 14px;
+}
+
+.msg.bot {
+  background: #222;
+  color: #00d4ff;
+  align-self: flex-start;
+}
+
+.msg.user {
+  background: #e60012;
+  color: white;
+  align-self: flex-end;
+}
+
+.chatbot-input {
+  display: flex;
+  border-top: 1px solid #444;
+}
+
+.chatbot-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: #111;
+  color: white;
+}
+
+.chatbot-input button {
+  background: #e60012;
+  border: none;
+  color: white;
+  padding: 0 16px;
+  cursor: pointer;
+}
+
+/* --- CHATBOT ESTILO GAMER --- */
+.chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+.chatbot-toggle {
+  background: linear-gradient(45deg, #e60012, #00d4ff);
+  border: none;
+  border-radius: 50%;
+  width: 80px;   /* más grande */
+  height: 80px;  /* más grande */
+  display: flex; /* centra el robot */
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  overflow: hidden;
+  animation: glowPulse 3s infinite alternate;
+}
+
+/* Efecto neón gamer */
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 25px rgba(230, 0, 18, 0.9),
+                0 0 40px rgba(0, 212, 255, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(230, 0, 18, 1),
+                0 0 60px rgba(0, 212, 255, 1);
+  }
+}
+
+
+
